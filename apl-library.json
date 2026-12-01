@@ -1,0 +1,20 @@
+{
+  "name": "idna",
+  "package": "idna",
+  "version": "1.0.0",
+  "title": "مكتبة idna — أسماء النطاقات الدولية للغة APL",
+  "description": "أسماء النطاقات الدولية. كلمات عربية للغة APL تلف حزمة idna.",
+  "entry": "idna_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "idna"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "idna"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-idna"
+}
